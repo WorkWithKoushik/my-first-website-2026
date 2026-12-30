@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A clean, modern personal website showcasing design, development, and UI/UX optimization services." />
+  <title>Welcome to My Website</title>
+
+  <!-- Google Fonts with graceful system fallbacks for offline use -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Scroll progress indicator -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Navigation Bar -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-container">
+      <a href="#home" class="brand" aria-label="Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+            <rect x="2" y="2" width="20" height="20" rx="6" fill="currentColor" />
+            <path d="M8 15.5L12 8.5L16 15.5" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            <circle cx="12" cy="15.5" r="1.25" fill="#C87A4B" />
+          </svg>
+        </span>
+        <span class="brand-text">MyWebsite<span class="brand-dot">.</span></span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary navigation">
+        <a href="#home" class="nav-link is-active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="mobileMenu"
+      >
+        <span class="menu-line"></span>
+        <span class="menu-line"></span>
+        <span class="menu-line"></span>
+      </button>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-menu" id="mobileMenu" hidden>
+      <nav class="container mobile-nav-links" aria-label="Mobile navigation">
+        <a href="#home" class="mobile-nav-link is-active">Home</a>
+        <a href="#about" class="mobile-nav-link">About</a>
+        <a href="#services" class="mobile-nav-link">Services</a>
+        <a href="#contact" class="mobile-nav-link">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="hero-glow hero-glow--primary"></div>
+        <div class="hero-glow hero-glow--accent"></div>
+        <div class="hero-grid"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-badge reveal">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span>Thoughtful Design &amp; Clean Code</span>
+        </div>
+
+        <h1 class="hero-title reveal reveal-delay-1">Welcome to My Website</h1>
+
+        <p class="hero-description reveal reveal-delay-2">
+          I craft modern, responsive, and user-focused digital experiences that turn
+          ambitious ideas into fast, polished websites you can be proud to share.
+        </p>
+
+        <div class="hero-actions reveal reveal-delay-3">
+          <a href="#services" class="btn btn-primary">
+            <span>Get Started</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+          <a href="#about" class="btn btn-secondary">Learn More</a>
+        </div>
+
+        <div class="hero-highlights reveal reveal-delay-4" aria-label="Key qualities">
+          <div class="hero-highlight-item">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            <span>Responsive on every device</span>
+          </div>
+          <div class="hero-highlight-item">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            <span>Fast &amp; accessible</span>
+          </div>
+          <div class="hero-highlight-item">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            <span>Clean, maintainable code</span>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-cue" aria-label="Scroll to About section">
+        <span class="scroll-cue-mouse" aria-hidden="true">
+          <span class="scroll-cue-wheel"></span>
+        </span>
+      </a>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section">
+      <div class="container about-grid">
+        <div class="about-media reveal">
+          <div class="about-image-frame">
+            <img
+              src="assets/about-workspace.jpg"
+              alt="Minimalist sunlit creative workspace with laptop and notebook"
+              class="about-image"
+              loading="lazy"
+            />
+          </div>
+          <div class="about-floating-card">
+            <div class="floating-card-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                <path d="M12 2L14.9 8.6L22 9.3L16.6 14L18.2 21L12 17.3L5.8 21L7.4 14L2 9.3L9.1 8.6L12 2Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <div>
+              <p class="floating-card-title">Quality First</p>
+              <p class="floating-card-sub">Pixel-accurate &amp; reliable builds</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-content">
+          <p class="section-eyebrow reveal">About Me</p>
+          <h2 class="section-title reveal reveal-delay-1">
+            Designing with clarity, building with purpose.
+          </h2>
+          <p class="about-text reveal reveal-delay-2">
+            I believe great websites feel effortless to use. By combining clean visual design
+            with dependable engineering, I create digital spaces that communicate clearly,
+            load quickly, and look sharp across phones, tablets, and desktops.
+          </p>
+          <p class="about-text reveal reveal-delay-2">
+            Whether you are launching a fresh personal portfolio, refreshing an existing site,
+            or refining your user experience, every detail—from typography and spacing to
+            subtle motion—is crafted intentionally.
+          </p>
+
+          <div class="stats-row reveal reveal-delay-3">
+            <div class="stat-item">
+              <span class="stat-number" data-target="40" data-suffix="+">40+</span>
+              <span class="stat-label">Projects Completed</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number" data-target="5" data-suffix="+">5+</span>
+              <span class="stat-label">Years Experience</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number" data-target="98" data-suffix="%">98%</span>
+              <span class="stat-label">Client Satisfaction</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section services-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">Services</p>
+          <h2 class="section-title">What I Can Do For You</h2>
+          <p class="section-subtitle">
+            Tailored web services designed to help you stand out online with clarity and confidence.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <!-- Service Card 1 -->
+          <article class="service-card reveal reveal-delay-1">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M12 20H21" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                <path d="M16.5 3.5C17.3284 2.67157 18.6716 2.67157 19.5 3.5C20.3284 4.32843 20.3284 5.67157 19.5 6.5L7 19L3 20L4 16L16.5 3.5Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3 class="service-title">Web Design</h3>
+            <p class="service-description">
+              Modern, balanced interfaces tailored to your identity with strong typography,
+              harmonious color systems, and intuitive visual hierarchy.
+            </p>
+            <button type="button" class="service-link" data-service="Web Design">
+              <span>Request this service</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+          </article>
+
+          <!-- Service Card 2 -->
+          <article class="service-card reveal reveal-delay-2">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M8 9L4 12L8 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M16 9L20 12L16 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M13.5 6L10.5 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3 class="service-title">Web Development</h3>
+            <p class="service-description">
+              Fast, responsive, and accessible websites built with semantic HTML, modern CSS,
+              and clean JavaScript that perform smoothly on every screen.
+            </p>
+            <button type="button" class="service-link" data-service="Web Development">
+              <span>Request this service</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+          </article>
+
+          <!-- Service Card 3 -->
+          <article class="service-card reveal reveal-delay-3">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M12 3V5M12 19V21M4.22 4.22L5.64 5.64M18.36 18.36L19.78 19.78M3 12H5M19 12H21M4.22 19.78L5.64 18.36M18.36 5.64L19.78 4.22" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8" />
+              </svg>
+            </div>
+            <h3 class="service-title">UI/UX Optimization</h3>
+            <p class="service-description">
+              Refining navigation, speed, spacing, and interactions so visitors find what they
+              need effortlessly and stay engaged longer.
+            </p>
+            <button type="button" class="service-link" data-service="UI/UX Optimization">
+              <span>Request this service</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <p class="section-eyebrow reveal">Contact</p>
+          <h2 class="section-title reveal reveal-delay-1">Let's Start a Conversation</h2>
+          <p class="contact-text reveal reveal-delay-2">
+            Have a project in mind, a question about my services, or just want to say hello?
+            Send a message using the form and I will get back to you promptly.
+          </p>
+
+          <div class="contact-details reveal reveal-delay-3">
+            <div class="contact-detail-item">
+              <div class="contact-detail-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                  <rect x="3" y="5" width="18" height="14" rx="2.5" stroke="currentColor" stroke-width="1.8" />
+                  <path d="M4 7L12 13L20 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <div>
+                <p class="contact-detail-label">Email</p>
+                <div class="contact-email-row">
+                  <a href="mailto:hello@mywebsite.example" class="contact-detail-value" id="emailValue">hello@mywebsite.example</a>
+                  <button type="button" class="copy-btn" id="copyEmailBtn" aria-label="Copy email address">
+                    Copy
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-detail-item">
+              <div class="contact-detail-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                  <path d="M12 21C16 17 19 13.5 19 10C19 6.13401 15.866 3 12 3C8.13401 3 5 6.13401 5 10C5 13.5 8 17 12 21Z" stroke="currentColor" stroke-width="1.8" />
+                  <circle cx="12" cy="10" r="2.5" stroke="currentColor" stroke-width="1.8" />
+                </svg>
+              </div>
+              <div>
+                <p class="contact-detail-label">Location</p>
+                <p class="contact-detail-value">Available Worldwide · Remote</p>
+              </div>
+            </div>
+
+            <div class="contact-detail-item">
+              <div class="contact-detail-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                  <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8" />
+                  <path d="M12 7V12L15 14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <div>
+                <p class="contact-detail-label">Response Time</p>
+                <p class="contact-detail-value">Usually within 24 hours</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-card reveal reveal-delay-2">
+          <form id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="nameInput" class="form-label">Full Name <span class="required-mark">*</span></label>
+              <input
+                type="text"
+                id="nameInput"
+                name="name"
+                class="form-control"
+                placeholder="Jane Doe"
+                autocomplete="name"
+                required
+              />
+              <p class="field-error" id="nameError" role="alert"></p>
+            </div>
+
+            <div class="form-group">
+              <label for="emailInput" class="form-label">Email Address <span class="required-mark">*</span></label>
+              <input
+                type="email"
+                id="emailInput"
+                name="email"
+                class="form-control"
+                placeholder="jane@example.com"
+                autocomplete="email"
+                required
+              />
+              <p class="field-error" id="emailError" role="alert"></p>
+            </div>
+
+            <div class="form-group">
+              <label for="serviceSelect" class="form-label">Service Interested In</label>
+              <select id="serviceSelect" name="service" class="form-control">
+                <option value="General Inquiry">General Inquiry</option>
+                <option value="Web Design">Web Design</option>
+                <option value="Web Development">Web Development</option>
+                <option value="UI/UX Optimization">UI/UX Optimization</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="messageInput" class="form-label">Message <span class="required-mark">*</span></label>
+              <textarea
+                id="messageInput"
+                name="message"
+                rows="4"
+                class="form-control form-textarea"
+                placeholder="Tell me a little about your project or question..."
+                required
+              ></textarea>
+              <p class="field-error" id="messageError" role="alert"></p>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+              <span class="btn-label">Send Message</span>
+              <span class="btn-spinner" aria-hidden="true"></span>
+            </button>
+
+            <p class="form-note">
+              Works without a backend — messages are validated and saved locally in your browser.
+            </p>
+          </form>
+
+          <!-- Form Success State -->
+          <div class="form-success" id="formSuccess" hidden>
+            <div class="success-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+                <path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3 class="success-title">Message Sent!</h3>
+            <p class="success-text" id="successSummary">
+              Thank you for reaching out. Your message has been saved locally in this browser.
+            </p>
+            <button type="button" class="btn btn-secondary" id="resetFormBtn">Send Another Message</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand-col">
+          <a href="#home" class="brand brand--light" aria-label="Home">
+            <span class="brand-mark" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                <rect x="2" y="2" width="20" height="20" rx="6" fill="currentColor" />
+                <path d="M8 15.5L12 8.5L16 15.5" stroke="#14171A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                <circle cx="12" cy="15.5" r="1.25" fill="#C87A4B" />
+              </svg>
+            </span>
+            <span class="brand-text">MyWebsite<span class="brand-dot">.</span></span>
+          </a>
+          <p class="footer-tagline">
+            Simple, modern, and responsive web experiences built with care.
+          </p>
+        </div>
+
+        <nav class="footer-links" aria-label="Footer navigation">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#services">Services</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="footer-socials" aria-label="Social links">
+          <a href="#contact" class="social-link" aria-label="Email">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+              <rect x="3" y="5" width="18" height="14" rx="2.5" stroke="currentColor" stroke-width="1.8" />
+              <path d="M4 7L12 13L20 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+          <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+              <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" fill="currentColor" />
+            </svg>
+          </a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+              <path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-4 0v7h-4v-7a6 6 0 016-6zM2 9h4v12H2zM4 6a2 2 0 100-4 2 2 0 000 4z" fill="currentColor" />
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="copyright">&copy; <span id="currentYear">2026</span> My Website. All rights reserved.</p>
+        <a href="#home" class="back-to-top" aria-label="Back to top">
+          <span>Back to top</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M12 19V5M12 5L6 11M12 5L18 11" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
